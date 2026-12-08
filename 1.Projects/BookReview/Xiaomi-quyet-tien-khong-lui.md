@@ -1,6 +1,6 @@
 # 📚 Xiaomi quyết tiến không lùi
 
-![Book Cover](../../../_meta/assets/XiaomiQuyetTienKhongLui_Cover.jpg)
+![Book Cover](../../_meta/assets/XiaomiQuyetTienKhongLui_Cover.jpg)
 
 ## 📋 Properties
 
