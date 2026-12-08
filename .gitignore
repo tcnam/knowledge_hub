@@ -1,0 +1,59 @@
+# ==========================================
+# 1. Heavy Reference Material (Local / Cloud Only)
+# ==========================================
+/3.Resources/References/
+
+# ==========================================
+# 2. Google Drive Sync Temp Files
+# ==========================================
+.tmp.driveupload/
+.tmp.drivedownload/
+*.gdoc
+*.gsheet
+*.gslides
+
+# ==========================================
+# 3. macOS & Windows System Files
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# 4. Editor / VS Code / PKM Temp & Local State
+# ==========================================
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.history/
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# ==========================================
+# 5. Code Build Artifacts (Python / Java in 2.Areas/CS_IT/)
+# ==========================================
+__pycache__/
+*.py[cod]
+.venv/
+*.class
+.idea/
+
+# ==========================================
+# 6. Large Media & Archive Files
+# ==========================================
+*.mp4
+*.mov
+*.mkv
+*.zip
+*.rar
+*.7z
+*.iso
+*.dmg
